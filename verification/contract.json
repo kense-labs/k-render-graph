@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 渲染依赖图(RenderGraph)拓扑调度器，以 Kahn 算法排序渲染通道、检测环路依赖并统计同步屏障数量。",
+  "domain": "通道数(0..4)、DAG 边集与环路注入共 24 组依赖图验证。",
+  "mutant": [
+    "    if scheduled != n {",
+    "    if scheduled == 0 {"
+  ]
+}
