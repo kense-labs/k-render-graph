@@ -1,4 +1,4 @@
-namespace core;
+namespace render_graph_core;
 
 import std;
 

@@ -1,7 +1,7 @@
 namespace render_graph;
 
 import std;
-import .internal.core;
+import .internal.render_graph_core;
 
 struct GraphSchedule {
     ok:            bool = false,
@@ -21,7 +21,7 @@ fn schedule_passes(deps: const i64[:], n: i64) -> GraphSchedule {
     if n <= 0 || n > 8 || deps.len < n {
         return GraphSchedule { ok: false, rc: 1, .. };
     }
-    let scheduled = core::topo_count(n, deps);
+    let scheduled = render_graph_core::topo_count(n, deps);
     if scheduled != n {
         return GraphSchedule { ok: false, rc: 2, .. };
     }
