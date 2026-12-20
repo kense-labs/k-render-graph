@@ -1,6 +1,6 @@
 # k-render-graph
 
-K1469 · 渲染依赖图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1469 · 渲染依赖图 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 渲染依赖图(RenderGraph)拓扑调度器，以 Kahn 算法排序渲染通道、检测环路依赖并统计同步屏障数量。
 
@@ -11,7 +11,7 @@ K1469 · 渲染依赖图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import render_graph;`：
 
 ```sh
-k add kense-labs/k-render-graph --version "^0.1.0"
+k add kense-labs/k-render-graph --version "^0.1.1"
 k lock
 k audit
 ```
