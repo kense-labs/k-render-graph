@@ -2,7 +2,7 @@ namespace render_graph_core;
 
 import std;
 
-fn topo_count(n: i64, deps: const i64[:]) -> i64 {
+inline fn topo_count(n: i64, deps: const i64[:]) -> i64 {
     var done:      i64[8] = [0; 8];
     var scheduled: i64    = 0;
     for _ in 0..n {
@@ -23,7 +23,7 @@ fn topo_count(n: i64, deps: const i64[:]) -> i64 {
             }
         }
         if picked < 0 { break; }
-        done[picked] = 1;
+        done[picked & 7] = 1;
         scheduled += 1;
     }
     return scheduled;

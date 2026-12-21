@@ -10,14 +10,14 @@ struct GraphSchedule {
     barrier_count: i64  = 0,
 }
 
-fn graph_diagnostic(rc: i64) -> const u8[:] {
+inline fn graph_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_pass_count"; }
     if rc == 2 { return "cyclic_pass_dependency"; }
     return "unknown_error";
 }
 
-fn schedule_passes(deps: const i64[:], n: i64) -> GraphSchedule {
+inline fn schedule_passes(deps: const i64[:], n: i64) -> GraphSchedule {
     if n <= 0 || n > 8 || deps.len < n {
         return GraphSchedule { ok: false, rc: 1, .. };
     }
